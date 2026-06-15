@@ -1,0 +1,11 @@
+version: "2"
+
+sql:
+  - engine: "mysql"
+    schema: "./db/sqlc/schema.sql"
+    queries: "./db/sqlc/query.sql"
+
+    gen:
+      go:
+        package: "sqlc"
+        out: "./db/sqlc/generated"

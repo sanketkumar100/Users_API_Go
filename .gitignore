@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Vendor
+/vendor/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Environment files
+.env
+
+# SQLC generated
+db/sqlc/generated/
+
+# Node
+node_modules/
